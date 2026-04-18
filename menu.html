@@ -1,0 +1,1346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Menu | Kanha Pure Veg Multi-Cuisine Restaurant - Mumbai</title>
+    <meta name="description" content="Explore the complete menu of Kanha Pure Veg Multi-Cuisine Restaurant. Soups, Starters, Main Course, Breads, Rice, Pizza, Pasta, Desserts & more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#065f46',
+                        'primary-dark': '#064e3b',
+                        'primary-light': '#10b981',
+                        gold: '#fbbf24',
+                        'gold-dark': '#f59e0b',
+                        'gold-light': '#fcd34d',
+                    },
+                    fontFamily: {
+                        'playfair': ['Playfair Display', 'serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #065f46; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #064e3b; }
+        html { scroll-behavior: smooth; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .menu-item { transition: all 0.3s ease; }
+        .menu-item:hover { background: rgba(6, 95, 70, 0.05); }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: #fbbf24; transition: width 0.3s ease; }
+        .nav-link:hover::after { width: 100%; }
+        .category-tab { transition: all 0.3s ease; }
+        .category-tab.active { background: #065f46; color: white; }
+        .btn-shine { position: relative; overflow: hidden; }
+        .btn-shine::before { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); transition: left 0.5s; }
+        .btn-shine:hover::before { left: 100%; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="font-poppins text-gray-800 bg-gray-50">
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-primary-dark/95 backdrop-blur-lg shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                        <i class="fas fa-leaf text-primary text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-playfair text-xl font-bold text-white">Kanha</h1>
+                        <p class="text-xs text-gold">Pure Veg</p>
+                    </div>
+                </a>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Home</a>
+                    <a href="index.html#about" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">About</a>
+                    <a href="menu.html" class="nav-link text-gold transition-colors duration-300 text-sm font-medium">Menu</a>
+                    <a href="index.html#gallery" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Gallery</a>
+                    <a href="index.html#contact" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Contact</a>
+                    <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20book%20a%20table" target="_blank" class="btn-shine bg-gold hover:bg-gold-dark text-primary font-semibold px-6 py-2.5 rounded-full transition-all duration-300 text-sm">Book Table</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-white hover:text-gold transition-colors">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-primary-dark/95 backdrop-blur-lg">
+            <div class="px-4 py-6 space-y-4">
+                <a href="index.html" class="block text-white hover:text-gold transition-colors py-2">Home</a>
+                <a href="index.html#about" class="block text-white hover:text-gold transition-colors py-2">About</a>
+                <a href="menu.html" class="block text-gold transition-colors py-2">Menu</a>
+                <a href="index.html#gallery" class="block text-white hover:text-gold transition-colors py-2">Gallery</a>
+                <a href="index.html#contact" class="block text-white hover:text-gold transition-colors py-2">Contact</a>
+                <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20book%20a%20table" target="_blank" class="inline-block bg-gold text-primary font-semibold px-6 py-3 rounded-full mt-4">Book Table</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-32 pb-16 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 left-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <span class="text-gold font-semibold text-sm tracking-wider uppercase">Our Complete</span>
+                <h1 class="font-playfair text-4xl md:text-6xl font-bold text-white mt-3 mb-4">Food <span class="text-gold">Menu</span></h1>
+                <p class="text-gray-300 max-w-2xl mx-auto">Explore our extensive range of delicious vegetarian dishes from Indian, Chinese, Continental, and Italian cuisines.</p>
+                <div class="mt-6 flex items-center justify-center gap-2 text-gold">
+                    <a href="index.html" class="hover:text-white transition-colors">Home</a>
+                    <i class="fas fa-chevron-right text-xs"></i>
+                    <span>Menu</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sticky top-20 z-40 bg-white shadow-md py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex overflow-x-auto pb-2 gap-3 no-scrollbar" id="category-nav">
+                <button onclick="scrollToCategory('thali')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Kanha Special Thali</button>
+                <button onclick="scrollToCategory('soup')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Soup & Salad</button>
+                <button onclick="scrollToCategory('asian')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Asian Appetizers</button>
+                <button onclick="scrollToCategory('appetizers')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Appetizers</button>
+                <button onclick="scrollToCategory('tandoor')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Tandoor</button>
+                <button onclick="scrollToCategory('main')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Main Course</button>
+                <button onclick="scrollToCategory('asian-main')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Asian Mains</button>
+                <button onclick="scrollToCategory('breads')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Indian Breads</button>
+                <button onclick="scrollToCategory('rice')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Rice & Khichdi</button>
+                <button onclick="scrollToCategory('pizza')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Pizza & Pasta</button>
+                <button onclick="scrollToCategory('sandwiches')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Sandwiches</button>
+                <button onclick="scrollToCategory('desserts')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Desserts</button>
+                <button onclick="scrollToCategory('beverages')" class="category-tab whitespace-nowrap px-5 py-2.5 rounded-full bg-gray-100 hover:bg-primary hover:text-white transition-all text-sm font-medium">Beverages</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Kanha Special Thali -->
+            <div id="thali" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-utensils text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Kanha Special Thali</h2>
+                        <p class="text-gray-500 text-sm">Complete meal experience</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-6 border-b border-gray-100 flex justify-between items-start">
+                        <div>
+                            <h4 class="font-semibold text-gray-800 text-lg">Kanha Special Punjabi Thali</h4>
+                            <p class="text-gray-500 text-sm mt-1">2 Starters, 2 vegetables, dal, rice, 2 butter roti, 1 dessert, buttermilk</p>
+                        </div>
+                        <span class="text-gold font-bold text-lg">₹499</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Soup & Salad -->
+            <div id="soup" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bowl-food text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Soup & Salad</h2>
+                        <p class="text-gray-500 text-sm">Fresh and healthy starters</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Soup</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">4 Mushroom Soup</h4><p class="text-gray-500 text-sm">Rich, earthy blend of four mushrooms</p></div>
+                        <span class="text-gold font-bold">₹189</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Broccoli & Almond Soup</h4><p class="text-gray-500 text-sm">Creamy medley of broccoli and roasted almonds</p></div>
+                        <span class="text-gold font-bold">₹179</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Burmese Khow Suey</h4><p class="text-gray-500 text-sm">Lemongrass coconut curry with garlic, onion, peanut, noodles</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Classic Hot & Sour</h4><p class="text-gray-500 text-sm">Flavorful Chinese soup with spicy and tangy elements</p></div>
+                        <span class="text-gold font-bold">₹169</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cream Of Broccoli Soup</h4><p class="text-gray-500 text-sm">Velvety, rich blend of tender broccoli</p></div>
+                        <span class="text-gold font-bold">₹169</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Lemon Coriander Soup</h4><p class="text-gray-500 text-sm">Refreshing with tangy lemon and aromatic coriander</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Minestrone</h4><p class="text-gray-500 text-sm">Hearty Italian soup with fresh vegetables and pasta</p></div>
+                        <span class="text-gold font-bold">₹189</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Sweet Corn Soup</h4><p class="text-gray-500 text-sm">Warm and comforting creamy soup with sweet corn</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tomato Soup</h4><p class="text-gray-500 text-sm">Tangy, smooth blend of ripe tomatoes</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Manchow Soup</h4><p class="text-gray-500 text-sm">Zesty mix of vegetables with crispy noodles</p></div>
+                        <span class="text-gold font-bold">₹169</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Salad</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Caesar Rustica Salad</h4><p class="text-gray-500 text-sm">Hearty variation of traditional Caesar salad</p></div>
+                        <span class="text-gold font-bold">₹229</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Green Salad</h4><p class="text-gray-500 text-sm">Crisp cucumber, tomato, onion & carrot</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Caesar Salad</h4><p class="text-gray-500 text-sm">Vegetarian twist with romaine lettuce and croutons</p></div>
+                        <span class="text-gold font-bold">₹219</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Watermelon & Feta Salad</h4><p class="text-gray-500 text-sm">Juicy watermelon cubes with creamy feta cheese</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Asian Appetizers -->
+            <div id="asian" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bowl-rice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Asian Appetizers</h2>
+                        <p class="text-gray-500 text-sm">Chinese & Thai delicacies</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Bangkok Style Thai Paneer</h4><p class="text-gray-500 text-sm">Marinated basil sauce, toasted bell pepper, deep-fried spicy paneer</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">BBQ Mushroom</h4><p class="text-gray-500 text-sm">Oriental-style wok-tossed mushroom</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Black Pepper Cottage Cheese</h4><p class="text-gray-500 text-sm">Spicy paneer with a kick of fiery pepper heat</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Classic Mushroom Chilli Pepper</h4><p class="text-gray-500 text-sm">Sautéed mushrooms tossed in fiery blend of chilies and garlic</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Crispy Cheese Manchurian</h4><p class="text-gray-500 text-sm">Crispy cheese balls in Manchurian sauce</p></div>
+                        <span class="text-gold font-bold">₹329</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Crispy Corn Chilly Pepper</h4><p class="text-gray-500 text-sm">Corn & water chestnut batter-fried, wok-tossed</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Crispy Paneer</h4><p class="text-gray-500 text-sm">Golden fried paneer cubes</p></div>
+                        <span class="text-gold font-bold">₹329</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Crunchy Lotus Stem</h4><p class="text-gray-500 text-sm">Lotus root tossed in chilli garlic sauce</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Hot Basil Paneer</h4><p class="text-gray-500 text-sm">Cottage cheese tossed with hot chilli sauce</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kung Pao Paneer</h4><p class="text-gray-500 text-sm">Spicy Chinese stir-fried paneer with veggies and chilli pepper</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Chilli Dry</h4><p class="text-gray-500 text-sm">Crispy paneer cubes tossed with bell peppers and onions</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Chilli Pepper</h4><p class="text-gray-500 text-sm">Fine mix of cottage cheese and vibrant chili peppers</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Green Pepper</h4><p class="text-gray-500 text-sm">Paneer stir-fried with crisp green peppers and onions</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Shanghai Chilli Paneer</h4><p class="text-gray-500 text-sm">Crispy paneer cubes tossed in spicy Shanghai sauce</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Shanghai Chilli Potato</h4><p class="text-gray-500 text-sm">Shanghai-style potato sticks with chilli garlic & celery</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Spicy Korean Paneer</h4><p class="text-gray-500 text-sm">Marinated paneer deep-fried with Korean sauce</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tai Pai Paneer</h4><p class="text-gray-500 text-sm">Peri peri paneer popcorn with black citrus cocktail sauce</p></div>
+                        <span class="text-gold font-bold">₹389</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Thai Basil Mushroom</h4><p class="text-gray-500 text-sm">Deep-fried mushroom tossed in Thai basil sauce</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Thai Basil Paneer</h4><p class="text-gray-500 text-sm">Deep-fried paneer tossed in Thai basil spicy sauce</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Crispy</h4><p class="text-gray-500 text-sm">Batter-fried veggies wok-tossed in Asian sauce</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Manchurian Dry</h4><p class="text-gray-500 text-sm">Crispy vegetable balls coated in Manchurian sauce</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Wok Fried Exotic Vegetables</h4><p class="text-gray-500 text-sm">Chef's special wok-fried exotic vegetables in butter garlic sauce</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Appetizers -->
+            <div id="appetizers" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-drumstick-bite text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Appetizers</h2>
+                        <p class="text-gray-500 text-sm">Continental & Indian starters</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Continental Appetizers</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cheese Chilli Garlic Bread</h4><p class="text-gray-500 text-sm">Crisp bread with a spicy, cheesy twist</p></div>
+                        <span class="text-gold font-bold">₹229</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cheese Garlic Bread</h4><p class="text-gray-500 text-sm">Bread infused with garlic and topped with melted cheese</p></div>
+                        <span class="text-gold font-bold">₹219</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Garlic Bread</h4><p class="text-gray-500 text-sm">Soft, buttery bread infused with garlic and herbs</p></div>
+                        <span class="text-gold font-bold">₹179</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Green Pepper Baby Potato</h4><p class="text-gray-500 text-sm">Baby potatoes deep-fried and tossed in green pepper sauce</p></div>
+                        <span class="text-gold font-bold">₹269</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Home-made Corn Nachos With Cheese</h4><p class="text-gray-500 text-sm">Crispy tortilla chips smothered in melted cheese</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Panko Fried Corn Cheese Ball</h4><p class="text-gray-500 text-sm">American corn blended with Italian herbs and cheese, coated in panko</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pesto Cheese Garlic Bread</h4><p class="text-gray-500 text-sm">Garlic bread topped with vibrant pesto and melted cheese</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Potato Croquettes</h4><p class="text-gray-500 text-sm">Deep-fried mashed potatoes finished with leek and mozzarella</p></div>
+                        <span class="text-gold font-bold">₹269</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tomato Onion Olives Bruschetta</h4><p class="text-gray-500 text-sm">Medley of tomato, onion, and olives atop crisp French baguette</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Truffle Mushroom On Toast</h4><p class="text-gray-500 text-sm">Earthy truffle-infused mushrooms on golden crisp toast</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Indian Appetizers</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Dahi Ke Kebab</h4><p class="text-gray-500 text-sm">Soft kebabs made with smooth yogurt and aromatic spices</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Hara Bhara Kebab</h4><p class="text-gray-500 text-sm">Wholesome vegetarian treat with vibrant greens</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Spinach Mushroom Cheese Balls</h4><p class="text-gray-500 text-sm">Crispy outside, meltingly soft inside with spinach and mushroom</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tandoor Appetizers -->
+            <div id="tandoor" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-fire text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Tandoor Appetizers</h2>
+                        <p class="text-gray-500 text-sm">Clay oven specialties</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Bhatti Ka Paneer</h4><p class="text-gray-500 text-sm">Cottage cheese marinated in chef's signature spice blend</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chimichurri Paneer Tikka</h4><p class="text-gray-500 text-sm">Paneer tikka with vibrant chimichurri sauce</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Global Assorted Veg Platter</h4><p class="text-gray-500 text-sm">Assorted selection of global vegetarian appetizers</p></div>
+                        <span class="text-gold font-bold">₹699</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Multani Mushroom</h4><p class="text-gray-500 text-sm">Stuffed mushrooms roasted in tandoor with spices and herbs</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Olive & Avocado Seekh Kabab</h4><p class="text-gray-500 text-sm">Chef's special creation combining olives and avocado</p></div>
+                        <span class="text-gold font-bold">₹419</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pahadi Paneer Tikka</h4><p class="text-gray-500 text-sm">Soft paneer marinated in herby green paste, grilled to smoky char</p></div>
+                        <span class="text-gold font-bold">₹389</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Achari Tikka</h4><p class="text-gray-500 text-sm">Cheesy paneer spiced with flavoured yoghurt, cooked in clay oven</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Banjara Tikka</h4><p class="text-gray-500 text-sm">Creamy paneer with zesty cheese-chili glaze</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Lasuni Tikka</h4><p class="text-gray-500 text-sm">Creamy paneer spiced with rustic golden garlic</p></div>
+                        <span class="text-gold font-bold">₹389</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Tikka</h4><p class="text-gray-500 text-sm">Marinated paneer cubes with smoky flavor</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Saffron Paneer Alfredo</h4><p class="text-gray-500 text-sm">Luxurious fusion of creamy Alfredo sauce with saffron</p></div>
+                        <span class="text-gold font-bold">₹429</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Baby Potato</h4><p class="text-gray-500 text-sm">Baby potato marinated in Indian spices, cooked in clay oven</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Broccoli</h4><p class="text-gray-500 text-sm">Fresh broccoli cooked in tandoori spices</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Mushroom</h4><p class="text-gray-500 text-sm">Tender mushrooms roasted in tandoor with spices</p></div>
+                        <span class="text-gold font-bold">₹339</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Veg Sheekh Kebab</h4><p class="text-gray-500 text-sm">Minced vegetables infused with fresh herbs and spices</p></div>
+                        <span class="text-gold font-bold">₹329</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Global Tandoori Platter</h4><p class="text-gray-500 text-sm">Grand assortment of various vegetarian tandoori delicacies</p></div>
+                        <span class="text-gold font-bold">₹799</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Course -->
+            <div id="main" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-utensils text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Main Course</h2>
+                        <p class="text-gray-500 text-sm">Indian specialties</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Special Main Course</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Aloo Gobhi Adrak</h4><p class="text-gray-500 text-sm">Classic Indian dish with potatoes and cauliflower cooked with ginger</p></div>
+                        <span class="text-gold font-bold">₹269</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Baby Corn Mushroom Masala</h4><p class="text-gray-500 text-sm">Baby corn and button mushrooms cooked in Indian spices</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Baingan Bharta</h4><p class="text-gray-500 text-sm">Smoky roasted eggplant mashed with spices</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Banarasi Malai Kofta</h4><p class="text-gray-500 text-sm">Soft paneer and potato koftas in creamy cashew-tomato gravy</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Dal Fry</h4><p class="text-gray-500 text-sm">Cooked yellow lentils infused with cumin seeds and aromatic spices</p></div>
+                        <span class="text-gold font-bold">₹229</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Dal Tadka</h4><p class="text-gray-500 text-sm">Yellow lentils tempered with garlic, cumin and red chilies</p></div>
+                        <span class="text-gold font-bold">₹239</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kaju Curry</h4><p class="text-gray-500 text-sm">Tender cashews simmered in rich, spiced tomato-based creamy gravy</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Lasooni Palak Paneer</h4><p class="text-gray-500 text-sm">Garlic-infused creamy spinach curry with soft paneer</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Methi Malai Paneer</h4><p class="text-gray-500 text-sm">Soft paneer cubes in creamy fenugreek gravy with rich cream</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mix Veg</h4><p class="text-gray-500 text-sm">Seasonal vegetables cooked in rich, aromatic gravy</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Noorani Kofta</h4><p class="text-gray-500 text-sm">Hand-rolled vegetable koftas in smooth, flavorful gravy</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Palak Dal Tadka</h4><p class="text-gray-500 text-sm">Yellow lentils cooked with fresh spinach and aromatic spices</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Palak Paneer</h4><p class="text-gray-500 text-sm">Soft paneer cooked in fresh spinach gravy</p></div>
+                        <span class="text-gold font-bold">₹339</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Butter Masala</h4><p class="text-gray-500 text-sm">Cubes of paneer cooked in rich brown gravy</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Kadai</h4><p class="text-gray-500 text-sm">Tender paneer cubes tossed with bell peppers in tomato gravy</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Kurchan</h4><p class="text-gray-500 text-sm">Soft paneer cubes cooked in savory blend of spices and herbs</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Lababdar</h4><p class="text-gray-500 text-sm">Paneer cubes and cashews in rich onion gravy</p></div>
+                        <span class="text-gold font-bold">₹389</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Makhni</h4><p class="text-gray-500 text-sm">Velvety paneer in rich tomato-based gravy with butter and cream</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Mutter Masala</h4><p class="text-gray-500 text-sm">Paneer cubes and fresh green peas cooked in brown gravy</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Pasanda</h4><p class="text-gray-500 text-sm">Soft paneer sandwiches filled with aromatic nut and spice mixture</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Tikka Masala</h4><p class="text-gray-500 text-sm">Paneer tikka cooked in tandoor with tomato-onion gravy</p></div>
+                        <span class="text-gold font-bold">₹389</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Sabzi Gulistani</h4><p class="text-gray-500 text-sm">Mixed vegetables cooked in kadhi gravy</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Sev Tamatar</h4><p class="text-gray-500 text-sm">Tomato-based curry with mixed vegetables</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Shyam Savera (Jain)</h4><p class="text-gray-500 text-sm">Special Jain preparation</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Chilli Milli</h4><p class="text-gray-500 text-sm">Bold and spicy stir-fry with colorful mix of fresh vegetables</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Diwani Handi</h4><p class="text-gray-500 text-sm">Mixed vegetables cooked in spinach gravy</p></div>
+                        <span class="text-gold font-bold">₹309</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Kheema Masala</h4><p class="text-gray-500 text-sm">Finely minced vegetables in rich, spiced tomato-based gravy</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Kolhapuri</h4><p class="text-gray-500 text-sm">Spicy, tangy vegetable curry with distinct Kolhapuri kick</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Navratan Korma</h4><p class="text-gray-500 text-sm">Fresh seasonal vegetables in creamy, mildly spiced gravy</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Asian Mains -->
+            <div id="asian-main" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bowl-rice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Asian Mains</h2>
+                        <p class="text-gray-500 text-sm">Noodles, Rice & Curries</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Asian Gravy Main Course</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Burmese Khow Suey</h4><p class="text-gray-500 text-sm">Coconut and lemongrass curry with noodles, garlic, onion, basil, peanut</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cottage Cheese Black Pepper Sauce</h4><p class="text-gray-500 text-sm">Grilled cottage cheese with BBQ sauce, mashed potato, stir-fried vegetables</p></div>
+                        <span class="text-gold font-bold">₹379</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Exotic Vegetable & Cottage Cheese</h4><p class="text-gray-500 text-sm">Exotic vegetables in black pepper sauce with cottage cheese</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mix Veg In Hot Garlic Sauce</h4><p class="text-gray-500 text-sm">Fresh vegetables stir-fried in bold, fiery garlic sauce</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer In Chilli Basil Sauce</h4><p class="text-gray-500 text-sm">Golden-fried paneer cubes in fragrant, tangy chilli basil sauce</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer In Choice Of Sauce</h4><p class="text-gray-500 text-sm">Soft paneer cubes in Black Bean, Hot Bean, Hot Garlic or Schezwan sauce</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Thai Curry Green</h4><p class="text-gray-500 text-sm">Green curry paste, coconut milk, spinach paste, and basil</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Thai Red Curry</h4><p class="text-gray-500 text-sm">Red Thai curry paste with coconut milk, basil, kaffir lime</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Thai Yellow Curry</h4><p class="text-gray-500 text-sm">Aromatic curry with turmeric, coconut milk, and spices</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Manchurian Gravy</h4><p class="text-gray-500 text-sm">Crispy vegetable balls simmered in savory Manchurian sauce</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Noodles & Rice</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Burnt Garlic Chilli Basil Noodles</h4><p class="text-gray-500 text-sm">Noodles stir-fried with chilli, kaffir lime leaf, golden garlic, basil</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chilli Garlic Noodles</h4><p class="text-gray-500 text-sm">Spicy, garlicky stir-fried noodles</p></div>
+                        <span class="text-gold font-bold">₹259</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chilli Garlic Rice</h4><p class="text-gray-500 text-sm">Spicy, garlicky fried rice with balanced kick</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Korean Noodles</h4><p class="text-gray-500 text-sm">Noodles tossed in fiery Korean sauce</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pan Fried Noodles</h4><p class="text-gray-500 text-sm">Pan-fried noodles with vegetables in Hunan sauce</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Burnt Garlic Rice</h4><p class="text-gray-500 text-sm">Aromatic rice tossed with burnt garlic and soft paneer</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Schezwan Fried Rice</h4><p class="text-gray-500 text-sm">Bold, spicy rice stir-fried with tangy Schezwan sauce</p></div>
+                        <span class="text-gold font-bold">₹269</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Singapore Mee Foon</h4><p class="text-gray-500 text-sm">Singapore-style Hakka noodles</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Burnt Garlic Pot Rice</h4><p class="text-gray-500 text-sm">Smoky, aromatic rice infused with crispy burnt garlic</p></div>
+                        <span class="text-gold font-bold">₹279</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Fried Rice</h4><p class="text-gray-500 text-sm">Rice stir-fried with colorful mix of vegetables</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Hakka Noodles</h4><p class="text-gray-500 text-sm">Chinese wok-tossed noodles with shredded vegetables</p></div>
+                        <span class="text-gold font-bold">₹259</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Triple Schezwan Fried Rice</h4><p class="text-gray-500 text-sm">Triple flavor Schezwan fried rice</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Yang Chow Fried Rice</h4><p class="text-gray-500 text-sm">Fragrant rice stir-fried with medley of vegetables</p></div>
+                        <span class="text-gold font-bold">₹289</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indian Breads -->
+            <div id="breads" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bread-slice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Indian Breads</h2>
+                        <p class="text-gray-500 text-sm">Fresh from the tandoor</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Aloo Paratha</h4><p class="text-gray-500 text-sm">Whole wheat flatbread stuffed with spiced potato filling</p></div>
+                        <span class="text-gold font-bold">₹89</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Amritsari Aloo Kulcha</h4><p class="text-gray-500 text-sm">Leavened flatbread stuffed with spiced mashed potatoes</p></div>
+                        <span class="text-gold font-bold">₹119</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Butter Kulcha</h4><p class="text-gray-500 text-sm">Soft leavened bread brushed with butter</p></div>
+                        <span class="text-gold font-bold">₹69</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Butter Naan</h4><p class="text-gray-500 text-sm">Soft and fluffy leavened bread baked in tandoor with butter</p></div>
+                        <span class="text-gold font-bold">₹79</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Butter Tandoori Roti</h4><p class="text-gray-500 text-sm">Traditional flatbread cooked in tandoor with butter</p></div>
+                        <span class="text-gold font-bold">₹49</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cheese Garlic Naan</h4><p class="text-gray-500 text-sm">Leavened bread filled with melted cheese and garlic</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chilli Garlic Naan</h4><p class="text-gray-500 text-sm">Leavened bread infused with spicy chili and garlic</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Fulka</h4><p class="text-gray-500 text-sm">Plain whole wheat roti</p></div>
+                        <span class="text-gold font-bold">₹29</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Laccha Paratha</h4><p class="text-gray-500 text-sm">Multi-layered crispy and flaky flatbread</p></div>
+                        <span class="text-gold font-bold">₹69</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Laccha Paratha (Choice Of)</h4><p class="text-gray-500 text-sm">Plain, Pudina (mint), or Spicy Masala</p></div>
+                        <span class="text-gold font-bold">₹79</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Plain Kulcha</h4><p class="text-gray-500 text-sm">Soft leavened bread</p></div>
+                        <span class="text-gold font-bold">₹59</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Naan</h4><p class="text-gray-500 text-sm">Soft and fluffy leavened bread baked in tandoor</p></div>
+                        <span class="text-gold font-bold">₹69</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Tandoori Roti</h4><p class="text-gray-500 text-sm">Traditional whole wheat flatbread cooked in tandoor</p></div>
+                        <span class="text-gold font-bold">₹39</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rice & Khichdi -->
+            <div id="rice" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bowl-rice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Rice & Khichdi</h2>
+                        <p class="text-gray-500 text-sm">Aromatic rice dishes</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Dal Khichdi</h4><p class="text-gray-500 text-sm">Yellow lentils with basmati rice, tempered with garlic and cumin</p></div>
+                        <span class="text-gold font-bold">₹229</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Dal Palak Khichdi</h4><p class="text-gray-500 text-sm">Yellow lentils with fresh spinach and basmati rice</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Jeera Rice</h4><p class="text-gray-500 text-sm">Cumin-flavored basmati rice</p></div>
+                        <span class="text-gold font-bold">₹179</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Matka Dum Biryani</h4><p class="text-gray-500 text-sm">Slow-cooked biryani in clay pot with aromatic spices</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Tikka Biryani</h4><p class="text-gray-500 text-sm">Slow-cooked biryani with paneer tikka and vegetables</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Steam Rice</h4><p class="text-gray-500 text-sm">Perfectly boiled basmati rice</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Biryani</h4><p class="text-gray-500 text-sm">Slow-cooked with seasonal vegetables and aromatic spices</p></div>
+                        <span class="text-gold font-bold">₹299</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Vegetable Pulao</h4><p class="text-gray-500 text-sm">Fragrant rice with fresh seasonal vegetables and spices</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pizza & Pasta -->
+            <div id="pizza" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-pizza-slice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Pizza & Pasta</h2>
+                        <p class="text-gray-500 text-sm">Italian favorites</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Pizza</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">4 Mushroom & Thyme Pizza</h4><p class="text-gray-500 text-sm">Tomato sauce, fresh button and enoki mushrooms, mozzarella, thyme</p></div>
+                        <span class="text-gold font-bold">₹449</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">BBQ Paneer Pizza</h4><p class="text-gray-500 text-sm">San Marzano tomato, fresh mozzarella, grilled paneer, onion, BBQ sauce</p></div>
+                        <span class="text-gold font-bold">₹429</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Italian Mexican Pizza</h4><p class="text-gray-500 text-sm">Fresh tomato sauce with corn, broccoli, olives, bell pepper, zucchini</p></div>
+                        <span class="text-gold font-bold">₹459</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Margherita Pizza</h4><p class="text-gray-500 text-sm">Sunrise tomato, mozzarella cheese, bocconcini, basil, olive oil</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mediterranean Pizza</h4><p class="text-gray-500 text-sm">Margherita base with bell peppers, artichokes, black olives, feta</p></div>
+                        <span class="text-gold font-bold">₹479</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Tikka Pizza</h4><p class="text-gray-500 text-sm">Topped with roasted bell pepper and marinated paneer tikka</p></div>
+                        <span class="text-gold font-bold">₹439</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Peri Peri Paneer Pizza</h4><p class="text-gray-500 text-sm">Peri peri marinated paneer, bell pepper, peri peri sauce, mozzarella</p></div>
+                        <span class="text-gold font-bold">₹459</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Deluxe Pizza</h4><p class="text-gray-500 text-sm">Bell pepper, onion, tomato, olives with mozzarella cheese</p></div>
+                        <span class="text-gold font-bold">₹399</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Pasta</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Ala Fungi</h4><p class="text-gray-500 text-sm">Creamy delicacy with béchamel sauce, mushrooms, and parmesan</p></div>
+                        <span class="text-gold font-bold">₹349</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Arrabiata</h4><p class="text-gray-500 text-sm">Spicy Italian pasta with tomato sauce, paprika, basil, oregano</p></div>
+                        <span class="text-gold font-bold">₹319</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Penne Mafia Pasta Mix Sauce</h4><p class="text-gray-500 text-sm">Pasta tossed in spicy creamy 'Mafia' sauce</p></div>
+                        <span class="text-gold font-bold">₹369</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pesto Pasta</h4><p class="text-gray-500 text-sm">Served with basil pesto and creamy sauce</p></div>
+                        <span class="text-gold font-bold">₹359</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Sandwiches -->
+            <div id="sandwiches" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-bread-slice text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Sandwiches</h2>
+                        <p class="text-gray-500 text-sm">Quick bites</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cheese Sandwich</h4><p class="text-gray-500 text-sm">Simple yet satisfying sandwich filled with melted cheese</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Grilled Cheese Sandwich</h4><p class="text-gray-500 text-sm">Classic grilled sandwich with gooey melted cheese</p></div>
+                        <span class="text-gold font-bold">₹179</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mumbai Masala Sandwich</h4><p class="text-gray-500 text-sm">Popular street-style sandwich with spiced mashed potatoes</p></div>
+                        <span class="text-gold font-bold">₹169</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Paneer Tikka Burst Grilled Sandwich</h4><p class="text-gray-500 text-sm">Grilled sandwich bursting with marinated paneer tikka</p></div>
+                        <span class="text-gold font-bold">₹229</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Club Sandwich</h4><p class="text-gray-500 text-sm">Triple-layered sandwich with fresh vegetables and cheese</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Veg Grilled Sandwich</h4><p class="text-gray-500 text-sm">Hearty grilled sandwich with medley of fresh vegetables</p></div>
+                        <span class="text-gold font-bold">₹189</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Desserts -->
+            <div id="desserts" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-ice-cream text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Desserts</h2>
+                        <p class="text-gray-500 text-sm">Sweet endings</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Butterscotch Ice Cream</h4><p class="text-gray-500 text-sm">Rich and creamy with buttery caramel and toffee flavor</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chocolate Ice Cream</h4><p class="text-gray-500 text-sm">Classic rich and creamy with intense chocolate flavor</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kesar Pista Ice Cream</h4><p class="text-gray-500 text-sm">Exotic ice cream with saffron and pistachios</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango Ice Cream</h4><p class="text-gray-500 text-sm">Sweet and tropical with ripe mango flavor</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Sizzling Brownie With Ice Cream</h4><p class="text-gray-500 text-sm">Warm chocolate brownie with vanilla ice cream</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Strawberry Ice Cream</h4><p class="text-gray-500 text-sm">Creamy ice cream with sweet and fruity strawberry flavor</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Vanilla Ice Cream</h4><p class="text-gray-500 text-sm">Timeless creamy ice cream with smooth vanilla flavor</p></div>
+                        <span class="text-gold font-bold">₹109</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Brownie With Ice Cream</h4><p class="text-gray-500 text-sm">Classic chocolate brownie served with ice cream</p></div>
+                        <span class="text-gold font-bold">₹199</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Caramel Custard</h4><p class="text-gray-500 text-sm">Smooth custard with caramel sauce</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chocolate Falooda</h4><p class="text-gray-500 text-sm">Rich chocolate-flavored milk with vermicelli, basil seeds, ice cream</p></div>
+                        <span class="text-gold font-bold">₹199</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Gulab Jamun</h4><p class="text-gray-500 text-sm">Classic Indian sweet dumplings in sugar syrup</p></div>
+                        <span class="text-gold font-bold">₹99</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Gulab Jamun With Rabdi</h4><p class="text-gray-500 text-sm">Gulab jamun served with thickened sweet milk</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kesar Falooda</h4><p class="text-gray-500 text-sm">Saffron-flavored milk with vermicelli, basil seeds, ice cream</p></div>
+                        <span class="text-gold font-bold">₹189</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango Falooda</h4><p class="text-gray-500 text-sm">Sweet mango-flavored milk with vermicelli, basil seeds, ice cream</p></div>
+                        <span class="text-gold font-bold">₹199</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Royal Falooda</h4><p class="text-gray-500 text-sm">Grand and rich falooda layered with various sweet treats</p></div>
+                        <span class="text-gold font-bold">₹249</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Beverages -->
+            <div id="beverages" class="menu-category mb-16 reveal">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="w-14 h-14 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-glass-water text-gold text-xl"></i>
+                    </div>
+                    <div>
+                        <h2 class="font-playfair text-3xl font-bold text-primary">Beverages</h2>
+                        <p class="text-gray-500 text-sm">Refreshing drinks</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Tea & Coffee</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Black Coffee</h4><p class="text-gray-500 text-sm">Classic, rich black coffee</p></div>
+                        <span class="text-gold font-bold">₹79</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Coffee</h4><p class="text-gray-500 text-sm">Classic hot coffee</p></div>
+                        <span class="text-gold font-bold">₹89</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Masala Chai</h4><p class="text-gray-500 text-sm">Traditional Indian tea with aromatic spices and milk</p></div>
+                        <span class="text-gold font-bold">₹49</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Masala Lemon Tea</h4><p class="text-gray-500 text-sm">Refreshing tea infused with Indian spices and tangy lemon</p></div>
+                        <span class="text-gold font-bold">₹59</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Fresh Juice</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango</h4><p class="text-gray-500 text-sm">Freshly squeezed sweet and tropical mango juice</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Orange</h4><p class="text-gray-500 text-sm">Freshly squeezed vitamin-rich citrus beverage</p></div>
+                        <span class="text-gold font-bold">₹109</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pineapple</h4><p class="text-gray-500 text-sm">Freshly squeezed tangy and sweet tropical drink</p></div>
+                        <span class="text-gold font-bold">₹119</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Pomegranate</h4><p class="text-gray-500 text-sm">Freshly squeezed vibrant and antioxidant-rich juice</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Sweetlime</h4><p class="text-gray-500 text-sm">Freshly squeezed refreshing and tangy citrus drink</p></div>
+                        <span class="text-gold font-bold">₹99</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Watermelon</h4><p class="text-gray-500 text-sm">Freshly squeezed sweet and hydrating tropical delight</p></div>
+                        <span class="text-gold font-bold">₹109</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Shakes</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Chocolate Shake</h4><p class="text-gray-500 text-sm">Rich and creamy shake made with luscious chocolate</p></div>
+                        <span class="text-gold font-bold">₹169</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kesar Thandai</h4><p class="text-gray-500 text-sm">Traditional Indian cooling drink with saffron, nuts, and spices</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kitkat Shake</h4><p class="text-gray-500 text-sm">Decadent shake blended with KitKat chocolate bars</p></div>
+                        <span class="text-gold font-bold">₹189</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango Shake</h4><p class="text-gray-500 text-sm">Tropical and creamy shake with sweet ripe mangoes</p></div>
+                        <span class="text-gold font-bold">₹159</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Oreo Shake</h4><p class="text-gray-500 text-sm">Creamy and delightful shake made with Oreo cookies</p></div>
+                        <span class="text-gold font-bold">₹179</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Strawberry Shake</h4><p class="text-gray-500 text-sm">Sweet and fruity shake with fresh strawberries</p></div>
+                        <span class="text-gold font-bold">₹159</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Vanilla Shake</h4><p class="text-gray-500 text-sm">Classic creamy shake with rich vanilla flavor</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="p-4 bg-primary/5 border-b border-primary/10">
+                        <h5 class="font-semibold text-primary">Lassi & Mocktails</h5>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango Lassi</h4><p class="text-gray-500 text-sm">Sweet and creamy yogurt drink blended with ripe mango pulp</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Cucumber Cooler</h4><p class="text-gray-500 text-sm">Crisp and refreshing drink made with fresh cucumber</p></div>
+                        <span class="text-gold font-bold">₹99</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Fresh Lime Soda</h4><p class="text-gray-500 text-sm">Fizzy and tangy drink with fresh lime juice and soda</p></div>
+                        <span class="text-gold font-bold">₹79</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Fruit Punch</h4><p class="text-gray-500 text-sm">Delicious medley of various fruit juices</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kesar Lassi</h4><p class="text-gray-500 text-sm">Rich and aromatic yogurt drink infused with saffron</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Kokam Sharbat</h4><p class="text-gray-500 text-sm">Refreshing and tangy drink made from kokam fruit</p></div>
+                        <span class="text-gold font-bold">₹89</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Mango Chilli Mint</h4><p class="text-gray-500 text-sm">Refreshing mocktail blending sweet mango, chili, and mint</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Masala Chass</h4><p class="text-gray-500 text-sm">Savory and spiced buttermilk with roasted cumin and herbs</p></div>
+                        <span class="text-gold font-bold">₹59</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Plain Lassi</h4><p class="text-gray-500 text-sm">Traditional Indian yogurt-based drink, plain and refreshing</p></div>
+                        <span class="text-gold font-bold">₹89</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Spicy Peru Chilli</h4><p class="text-gray-500 text-sm">Vibrant and zesty mocktail with a spicy kick</p></div>
+                        <span class="text-gold font-bold">₹129</span>
+                    </div>
+                    <div class="menu-item p-5 border-b border-gray-100 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Virgin Blue Lagoon</h4><p class="text-gray-500 text-sm">Refreshing and visually stunning blue mocktail</p></div>
+                        <span class="text-gold font-bold">₹149</span>
+                    </div>
+                    <div class="menu-item p-5 flex justify-between items-start">
+                        <div><h4 class="font-semibold text-gray-800">Virgin Mojito</h4><p class="text-gray-500 text-sm">Classic refreshing mocktail with muddled mint and lime</p></div>
+                        <span class="text-gold font-bold">₹139</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-primary relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform translate-x-1/2 translate-y-1/2"></div>
+        </div>
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="font-playfair text-3xl md:text-4xl font-bold text-white mb-4">Ready to <span class="text-gold">Order?</span></h2>
+            <p class="text-gray-300 mb-8">Get your favorite dishes delivered to your doorstep or book a table for a delightful dining experience.</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20place%20an%20order" target="_blank" class="btn-shine w-full sm:w-auto bg-gold hover:bg-gold-dark text-primary font-semibold px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </a>
+                <a href="index.html#contact" class="btn-shine w-full sm:w-auto bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary font-semibold px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-map-marker-alt"></i> Visit Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-primary text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold">Kanha</h3>
+                            <p class="text-xs text-gold">Pure Veg</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">Experience the best multi-cuisine vegetarian food in Mumbai. Pure Veg. Pure Taste. Pure Happiness.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-gold transition-colors text-sm">Home</a></li>
+                        <li><a href="index.html#about" class="text-gray-400 hover:text-gold transition-colors text-sm">About Us</a></li>
+                        <li><a href="menu.html" class="text-gray-400 hover:text-gold transition-colors text-sm">Our Menu</a></li>
+                        <li><a href="index.html#gallery" class="text-gray-400 hover:text-gold transition-colors text-sm">Gallery</a></li>
+                        <li><a href="index.html#contact" class="text-gray-400 hover:text-gold transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-gold mt-1"></i>
+                            <span class="text-gray-400 text-sm">Desai Naka, Kalyan - Shilphata Rd, near Croma Showroom, Dombivli, Mumbai</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-gold"></i>
+                            <a href="tel:+917900072900" class="text-gray-400 hover:text-gold transition-colors text-sm">+91 7900072900</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-gold"></i>
+                            <span class="text-gray-400 text-sm">8:00 AM – 11:30 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Order Online</h4>
+                    <div class="space-y-3">
+                        <a href="https://www.swiggy.com" target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-gold transition-colors text-sm"><i class="fas fa-motorcycle"></i> Swiggy</a>
+                        <a href="https://www.zomato.com" target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-gold transition-colors text-sm"><i class="fas fa-utensils"></i> Zomato</a>
+                        <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20place%20an%20order" target="_blank" class="flex items-center gap-3 text-gray-400 hover:text-gold transition-colors text-sm"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-gray-400 text-sm text-center md:text-left">© 2024 Kanha Pure Veg. All Rights Reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Mobile Menu
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+        
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+        
+        // Scroll Reveal Animation
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                const revealPoint = 100;
+                
+                if (elementTop < windowHeight - revealPoint) {
+                    element.classList.add('active');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+        
+        // Scroll to Category
+        function scrollToCategory(categoryId) {
+            const element = document.getElementById(categoryId);
+            if (element) {
+                const headerOffset = 180;
+                const elementPosition = element.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: 'smooth'
+                });
+            }
+        }
+        
+        // Update active category tab on scroll
+        const categories = document.querySelectorAll('.menu-category');
+        const categoryTabs = document.querySelectorAll('.category-tab');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            categories.forEach(category => {
+                const categoryTop = category.offsetTop;
+                const categoryHeight = category.clientHeight;
+                
+                if (pageYOffset >= categoryTop - 200) {
+                    current = category.getAttribute('id');
+                }
+            });
+            
+            categoryTabs.forEach(tab => {
+                tab.classList.remove('active');
+                if (tab.getAttribute('onclick').includes(current)) {
+                    tab.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

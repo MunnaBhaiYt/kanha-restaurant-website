@@ -1,0 +1,1131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanha Pure Veg | Multi-Cuisine Restaurant - Mumbai</title>
+    <meta name="description" content="Experience the best multi-cuisine vegetarian food in Mumbai at Kanha Pure Veg. Pure Veg. Pure Taste. Pure Happiness.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#065f46',
+                        'primary-dark': '#064e3b',
+                        'primary-light': '#10b981',
+                        gold: '#fbbf24',
+                        'gold-dark': '#f59e0b',
+                        'gold-light': '#fcd34d',
+                    },
+                    fontFamily: {
+                        'playfair': ['Playfair Display', 'serif'],
+                        'poppins': ['Poppins', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
+                        'fade-in': 'fadeIn 1s ease-out forwards',
+                        'slide-in-left': 'slideInLeft 0.8s ease-out forwards',
+                        'slide-in-right': 'slideInRight 0.8s ease-out forwards',
+                        'scale-in': 'scaleIn 0.6s ease-out forwards',
+                        'float': 'float 3s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(30px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        },
+                        fadeIn: {
+                            '0%': { opacity: '0' },
+                            '100%': { opacity: '1' },
+                        },
+                        slideInLeft: {
+                            '0%': { opacity: '0', transform: 'translateX(-50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        },
+                        slideInRight: {
+                            '0%': { opacity: '0', transform: 'translateX(50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' },
+                        },
+                        scaleIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.9)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    
+    <style>
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #065f46;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #064e3b;
+        }
+        
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Reveal Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Stagger delays */
+        .reveal-delay-1 { transition-delay: 0.1s; }
+        .reveal-delay-2 { transition-delay: 0.2s; }
+        .reveal-delay-3 { transition-delay: 0.3s; }
+        .reveal-delay-4 { transition-delay: 0.4s; }
+        .reveal-delay-5 { transition-delay: 0.5s; }
+        
+        /* Hero Parallax */
+        .hero-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        /* Glass Effect */
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+        
+        /* Card Hover Effects */
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* Image Zoom Effect */
+        .img-zoom {
+            overflow: hidden;
+        }
+        .img-zoom img {
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .img-zoom:hover img {
+            transform: scale(1.1);
+        }
+        
+        /* Button Shine Effect */
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shine::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+            transition: left 0.5s;
+        }
+        .btn-shine:hover::before {
+            left: 100%;
+        }
+        
+        /* Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 50%, #fbbf24 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Menu Item Hover */
+        .menu-item {
+            transition: all 0.3s ease;
+        }
+        .menu-item:hover {
+            background: rgba(6, 95, 70, 0.05);
+        }
+        
+        /* Navigation Link Underline */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: #fbbf24;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        
+        /* Loading Animation */
+        .loader {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #065f46;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="font-poppins text-gray-800 bg-gray-50">
+    
+    <!-- ==================== NAVBAR ==================== -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo -->
+                <a href="#home" class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                        <i class="fas fa-leaf text-primary text-lg"></i>
+                    </div>
+                    <div>
+                        <h1 class="font-playfair text-xl font-bold text-white">Kanha</h1>
+                        <p class="text-xs text-gold">Pure Veg</p>
+                    </div>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Home</a>
+                    <a href="#about" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">About</a>
+                    <a href="#menu" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Menu</a>
+                    <a href="#gallery" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Gallery</a>
+                    <a href="#contact" class="nav-link text-white hover:text-gold transition-colors duration-300 text-sm font-medium">Contact</a>
+                    <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20book%20a%20table" target="_blank" class="btn-shine bg-gold hover:bg-gold-dark text-primary font-semibold px-6 py-2.5 rounded-full transition-all duration-300 text-sm">
+                        Book Table
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-white hover:text-gold transition-colors">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-primary-dark/95 backdrop-blur-lg">
+            <div class="px-4 py-6 space-y-4">
+                <a href="#home" class="block text-white hover:text-gold transition-colors py-2">Home</a>
+                <a href="#about" class="block text-white hover:text-gold transition-colors py-2">About</a>
+                <a href="#menu" class="block text-white hover:text-gold transition-colors py-2">Menu</a>
+                <a href="#gallery" class="block text-white hover:text-gold transition-colors py-2">Gallery</a>
+                <a href="#contact" class="block text-white hover:text-gold transition-colors py-2">Contact</a>
+                <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20book%20a%20table" target="_blank" class="inline-block bg-gold text-primary font-semibold px-6 py-3 rounded-full mt-4">
+                    Book Table
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center hero-bg" style="background-image: url('hero-bg.jpg');">
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/70"></div>
+        
+        <!-- Content -->
+        <div class="relative z-10 text-center px-4 max-w-5xl mx-auto">
+            <!-- Badge -->
+            <div class="animate-fade-in-up mb-6">
+                <span class="inline-flex items-center px-4 py-2 bg-gold/20 border border-gold/40 rounded-full text-gold text-sm font-medium">
+                    <i class="fas fa-star mr-2"></i>
+                    4.2 Rating | 700+ Happy Customers
+                </span>
+            </div>
+            
+            <!-- Heading -->
+            <h1 class="animate-fade-in-up font-playfair text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-6 leading-tight" style="animation-delay: 0.2s;">
+                Pure Veg. <span class="text-gold">Pure Taste.</span><br>Pure Happiness.
+            </h1>
+            
+            <!-- Subheading -->
+            <p class="animate-fade-in-up text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto" style="animation-delay: 0.4s;">
+                Experience the best multi-cuisine vegetarian food in Mumbai. Where authentic flavors meet modern culinary artistry.
+            </p>
+            
+            <!-- Buttons -->
+            <div class="animate-fade-in-up flex flex-col sm:flex-row items-center justify-center gap-4" style="animation-delay: 0.6s;">
+                <a href="#menu" class="btn-shine w-full sm:w-auto bg-gold hover:bg-gold-dark text-primary font-semibold px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fas fa-utensils"></i>
+                    View Menu
+                </a>
+                <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20book%20a%20table" target="_blank" class="btn-shine w-full sm:w-auto bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary font-semibold px-8 py-4 rounded-full transition-all duration-300 flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp"></i>
+                    Book Table
+                </a>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-float">
+                <a href="#about" class="text-white/70 hover:text-gold transition-colors">
+                    <i class="fas fa-chevron-down text-2xl"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left Content -->
+                <div class="reveal">
+                    <span class="text-gold font-semibold text-sm tracking-wider uppercase">About Us</span>
+                    <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3 mb-6">
+                        A Culinary Journey of <span class="text-gold">Pure Vegetarian</span> Delights
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Welcome to Kanha Pure Veg, where we bring you the finest multi-cuisine vegetarian experience in Mumbai. Established with a passion for authentic flavors and a commitment to quality, we have been serving delightful experiences through the art of cooking.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Our expert chefs craft each dish with love, using only the freshest ingredients sourced from local markets. From traditional Indian curries to exotic Chinese delicacies, from crispy South Indian dosas to spicy street food – we have something to satisfy every palate.
+                    </p>
+                    
+                    <!-- Highlight Badges -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3 p-4 bg-primary/5 rounded-xl">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-seedling text-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">100% Pure Veg</h4>
+                                <p class="text-xs text-gray-500">Always vegetarian</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-primary/5 rounded-xl">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-globe text-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">Multi-Cuisine</h4>
+                                <p class="text-xs text-gray-500">Diverse flavors</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-primary/5 rounded-xl">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-users text-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">Family Friendly</h4>
+                                <p class="text-xs text-gray-500">Perfect for all</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 p-4 bg-primary/5 rounded-xl">
+                            <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-shield-alt text-gold text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-primary">Hygienic Kitchen</h4>
+                                <p class="text-xs text-gray-500">Clean & safe</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Image -->
+                <div class="reveal reveal-delay-2 relative">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-full h-full border-4 border-gold rounded-2xl"></div>
+                        <img src="gallery-2.jpg" alt="Delicious Paneer Butter Masala" class="relative rounded-2xl shadow-2xl w-full object-cover h-[500px]">
+                        
+                        <!-- Floating Card -->
+                        <div class="absolute -bottom-6 -right-6 bg-white rounded-xl shadow-xl p-6 max-w-xs">
+                            <div class="flex items-center gap-4">
+                                <div class="w-14 h-14 bg-gold rounded-full flex items-center justify-center">
+                                    <i class="fas fa-award text-primary text-2xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-playfair text-2xl font-bold text-primary">15+</p>
+                                    <p class="text-sm text-gray-600">Years of Excellence</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== MENU SECTION ==================== -->
+    <section id="menu" class="py-20 md:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold font-semibold text-sm tracking-wider uppercase">Our Menu</span>
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3">
+                    Delicious <span class="text-gold">Dishes</span> For You
+                </h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    Explore our wide range of mouth-watering vegetarian delicacies crafted with love and authentic spices.
+                </p>
+            </div>
+            
+            <!-- Menu Categories -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Starters -->
+                <div class="reveal reveal-delay-1 bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gallery-1.jpg" alt="Starters" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-fire text-primary"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold text-primary">Starters</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Paneer Chilli</h4>
+                                    <p class="text-sm text-gray-500">Crispy paneer cubes tossed with bell peppers</p>
+                                </div>
+                                <span class="text-gold font-bold">₹249</span>
+                            </div>
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Veg Manchurian</h4>
+                                    <p class="text-sm text-gray-500">Mixed vegetable balls in tangy sauce</p>
+                                </div>
+                                <span class="text-gold font-bold">₹229</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Main Course -->
+                <div class="reveal reveal-delay-2 bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gallery-2.jpg" alt="Main Course" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-utensils text-primary"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold text-primary">Main Course</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Paneer Butter Masala</h4>
+                                    <p class="text-sm text-gray-500">Creamy tomato gravy with soft paneer</p>
+                                </div>
+                                <span class="text-gold font-bold">₹349</span>
+                            </div>
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Veg Kolhapuri</h4>
+                                    <p class="text-sm text-gray-500">Spicy Maharashtrian mixed vegetable curry</p>
+                                </div>
+                                <span class="text-gold font-bold">₹299</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- South Indian -->
+                <div class="reveal reveal-delay-3 bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gallery-3.jpg" alt="South Indian" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-leaf text-primary"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold text-primary">South Indian</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Masala Dosa</h4>
+                                    <p class="text-sm text-gray-500">Crispy dosa with spiced potato filling</p>
+                                </div>
+                                <span class="text-gold font-bold">₹179</span>
+                            </div>
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Idli Sambhar</h4>
+                                    <p class="text-sm text-gray-500">Soft steamed cakes with lentil soup</p>
+                                </div>
+                                <span class="text-gold font-bold">₹149</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Street Food -->
+                <div class="reveal reveal-delay-1 bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gallery-4.jpg" alt="Street Food" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-pepper-hot text-primary"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold text-primary">Street Food</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Pav Bhaji</h4>
+                                    <p class="text-sm text-gray-500">Mumbai's famous vegetable mash with buttered buns</p>
+                                </div>
+                                <span class="text-gold font-bold">₹199</span>
+                            </div>
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Chole Kulcha</h4>
+                                    <p class="text-sm text-gray-500">Spicy chickpea curry with soft bread</p>
+                                </div>
+                                <span class="text-gold font-bold">₹219</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chinese -->
+                <div class="reveal reveal-delay-2 bg-white rounded-2xl shadow-lg overflow-hidden card-hover">
+                    <div class="h-48 overflow-hidden">
+                        <img src="gallery-5.jpg" alt="Chinese" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-4">
+                            <div class="w-10 h-10 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-bowl-rice text-primary"></i>
+                            </div>
+                            <h3 class="font-playfair text-xl font-bold text-primary">Chinese</h3>
+                        </div>
+                        <div class="space-y-4">
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Hakka Noodles</h4>
+                                    <p class="text-sm text-gray-500">Stir-fried noodles with vegetables</p>
+                                </div>
+                                <span class="text-gold font-bold">₹229</span>
+                            </div>
+                            <div class="menu-item flex justify-between items-start p-3 rounded-lg">
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Fried Rice</h4>
+                                    <p class="text-sm text-gray-500">Aromatic rice with mixed vegetables</p>
+                                </div>
+                                <span class="text-gold font-bold">₹249</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- View Full Menu CTA -->
+                <div class="reveal reveal-delay-3 bg-primary rounded-2xl shadow-lg overflow-hidden flex flex-col items-center justify-center p-8 text-center">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mb-4">
+                        <i class="fas fa-book-open text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-2xl font-bold text-white mb-3">View Full Menu</h3>
+                    <p class="text-gray-300 mb-6">Discover more delicious dishes waiting for you.</p>
+                    <a href="menu.html" class="btn-shine bg-gold hover:bg-gold-dark text-primary font-semibold px-8 py-3 rounded-full transition-all duration-300">
+                        Get Full Menu
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY SECTION ==================== -->
+    <section id="gallery" class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold font-semibold text-sm tracking-wider uppercase">Gallery</span>
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3">
+                    Food <span class="text-gold">Gallery</span>
+                </h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    A visual feast of our most loved dishes, prepared with passion and presented with perfection.
+                </p>
+            </div>
+            
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="reveal reveal-delay-1 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-1.jpg" alt="Paneer Chilli" class="w-full h-72 object-cover">
+                </div>
+                <div class="reveal reveal-delay-2 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-2.jpg" alt="Paneer Butter Masala" class="w-full h-72 object-cover">
+                </div>
+                <div class="reveal reveal-delay-3 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-3.jpg" alt="Masala Dosa" class="w-full h-72 object-cover">
+                </div>
+                <div class="reveal reveal-delay-1 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-4.jpg" alt="Pav Bhaji" class="w-full h-72 object-cover">
+                </div>
+                <div class="reveal reveal-delay-2 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-5.jpg" alt="Hakka Noodles" class="w-full h-72 object-cover">
+                </div>
+                <div class="reveal reveal-delay-3 img-zoom rounded-2xl overflow-hidden shadow-lg">
+                    <img src="gallery-6.jpg" alt="Idli Sambar" class="w-full h-72 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US SECTION ==================== -->
+    <section class="py-20 md:py-32 bg-primary relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform -translate-x-1/2 -translate-y-1/2"></div>
+            <div class="absolute bottom-0 right-0 w-96 h-96 bg-gold rounded-full filter blur-3xl transform translate-x-1/2 translate-y-1/2"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold font-semibold text-sm tracking-wider uppercase">Why Choose Us</span>
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-white mt-3">
+                    What Makes Us <span class="text-gold">Special</span>
+                </h2>
+            </div>
+            
+            <!-- Feature Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="reveal reveal-delay-1 bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-carrot text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-bold text-white mb-3">Fresh Ingredients</h3>
+                    <p class="text-gray-300 text-sm">We source only the freshest vegetables and ingredients daily for the best taste.</p>
+                </div>
+                
+                <div class="reveal reveal-delay-2 bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-fire-alt text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-bold text-white mb-3">Authentic Taste</h3>
+                    <p class="text-gray-300 text-sm">Traditional recipes passed down through generations, cooked with love.</p>
+                </div>
+                
+                <div class="reveal reveal-delay-3 bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tags text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-bold text-white mb-3">Affordable Pricing</h3>
+                    <p class="text-gray-300 text-sm">Premium quality food at prices that won't break the bank.</p>
+                </div>
+                
+                <div class="reveal reveal-delay-4 bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20 hover:bg-white/20 transition-all duration-300 card-hover">
+                    <div class="w-16 h-16 bg-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shipping-fast text-primary text-2xl"></i>
+                    </div>
+                    <h3 class="font-playfair text-xl font-bold text-white mb-3">Fast Service</h3>
+                    <p class="text-gray-300 text-sm">Quick preparation and serving so you can enjoy your meal without waiting.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ONLINE ORDER SECTION ==================== -->
+    <section class="py-20 md:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="grid lg:grid-cols-2">
+                    <!-- Left Content -->
+                    <div class="p-10 md:p-16 flex flex-col justify-center">
+                        <span class="text-gold font-semibold text-sm tracking-wider uppercase">Order Online</span>
+                        <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3 mb-6">
+                            Get Your Food <span class="text-gold">Delivered</span>
+                        </h2>
+                        <p class="text-gray-600 mb-8 leading-relaxed">
+                            Craving our delicious food at home? Order now from your favorite food delivery platforms and enjoy the taste of Kanha Pure Veg in the comfort of your home.
+                        </p>
+                        
+                        <!-- Order Buttons -->
+                        <div class="space-y-4">
+                            <a href="https://www.swiggy.com" target="_blank" class="btn-shine flex items-center justify-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300">
+                                <i class="fas fa-motorcycle text-xl"></i>
+                                Order on Swiggy
+                            </a>
+                            <a href="https://www.zomato.com" target="_blank" class="btn-shine flex items-center justify-center gap-3 bg-red-500 hover:bg-red-600 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300">
+                                <i class="fas fa-utensils text-xl"></i>
+                                Order on Zomato
+                            </a>
+                            <a href="https://wa.me/917900072900?text=Hello%20I%20want%20to%20place%20an%20order" target="_blank" class="btn-shine flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                                Order on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Image -->
+                    <div class="relative hidden lg:block">
+                        <img src="hero-bg.jpg" alt="Delicious Food" class="absolute inset-0 w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-r from-white via-transparent to-transparent"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESERVATION SECTION ==================== -->
+    <section class="py-20 md:py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left Content -->
+                <div class="reveal">
+                    <span class="text-gold font-semibold text-sm tracking-wider uppercase">Reservation</span>
+                    <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3 mb-6">
+                        Book Your <span class="text-gold">Table</span>
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-8">
+                        Planning a special dinner or a family gathering? Reserve your table in advance and we'll make sure everything is perfect for your visit.
+                    </p>
+                    
+                    <!-- Contact Info -->
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Call Us</p>
+                                <p class="font-semibold text-primary">+91 7900072900</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center">
+                                <i class="fas fa-clock text-primary"></i>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">Opening Hours</p>
+                                <p class="font-semibold text-primary">8:00 AM – 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Reservation Form -->
+                 <div class="reveal reveal-delay-2">
+                    <form id="reservation-form" class="bg-gray-50 rounded-2xl p-8 shadow-lg">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
+                                <input type="text" name="name" placeholder="John Doe" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" name="phone" placeholder="+91 98765 43210" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Date</label>
+                                <input type="date" name="date" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Time</label>
+                                <input type="time" name="time" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                            </div>
+                            <div class="md:col-span-2">
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Number of Guests</label>
+                                <select name="guests" required class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-all">
+                                    <option>1 Person</option>
+                                    <option>2 People</option>
+                                    <option>3 People</option>
+                                    <option>4 People</option>
+                                    <option>5 People</option>
+                                    <option>6+ People</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-shine w-full mt-6 bg-primary hover:bg-primary-dark text-white font-semibold px-8 py-4 rounded-xl transition-all duration-300 flex items-center justify-center gap-2">
+                            <i class="fas fa-calendar-check"></i>
+                            Book Table
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 md:py-32 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center mb-16 reveal">
+                <span class="text-gold font-semibold text-sm tracking-wider uppercase">Contact Us</span>
+                <h2 class="font-playfair text-4xl md:text-5xl font-bold text-primary mt-3">
+                    Get In <span class="text-gold">Touch</span>
+                </h2>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                    We'd love to hear from you. Visit us, call us, or drop us a message.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Contact Cards -->
+                <div class="reveal reveal-delay-1 lg:col-span-1 space-y-6">
+                    <!-- Address -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-map-marker-alt text-primary text-xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-lg font-bold text-primary mb-2">Our Address</h3>
+                        <p class="text-gray-600 text-sm">
+                            Desai Naka, Kalyan - Shilphata Rd,<br>
+                            near Croma Showroom,<br>
+                            Dombivli, Mumbai, India
+                        </p>
+                    </div>
+                    
+                    <!-- Phone -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-phone-alt text-primary text-xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-lg font-bold text-primary mb-2">Phone Number</h3>
+                        <p class="text-gray-600 text-sm">
+                            <a href="tel:+917900072900" class="hover:text-primary transition-colors">+91 7900072900</a>
+                        </p>
+                    </div>
+                    
+                    <!-- Timing -->
+                    <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-clock text-primary text-xl"></i>
+                        </div>
+                        <h3 class="font-playfair text-lg font-bold text-primary mb-2">Opening Hours</h3>
+                        <p class="text-gray-600 text-sm">
+                            Daily: 8:00 AM – 11:30 PM<br>
+                            <span class="text-gold">Open Now</span>
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Map -->
+                <div class="reveal reveal-delay-2 lg:col-span-2">
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden h-full min-h-[400px]">
+                        <iframe 
+                            src="https://www.google.com/maps?q=19.1586898,73.0673565&output=embed" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0; min-height: 400px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-primary-dark text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div>
+                    <div class="flex items-center space-x-2 mb-6">
+                        <div class="w-10 h-10 bg-gold rounded-full flex items-center justify-center">
+                            <i class="fas fa-leaf text-primary text-lg"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-playfair text-xl font-bold">Kanha</h3>
+                            <p class="text-xs text-gold">Pure Veg</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Experience the best multi-cuisine vegetarian food in Mumbai. Pure Veg. Pure Taste. Pure Happiness.
+                    </p>
+                    <!-- Social Icons -->
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-gold rounded-full flex items-center justify-center transition-all duration-300 hover:text-primary">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-gold transition-colors text-sm">Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-gold transition-colors text-sm">About Us</a></li>
+                        <li><a href="#menu" class="text-gray-400 hover:text-gold transition-colors text-sm">Our Menu</a></li>
+                        <li><a href="#gallery" class="text-gray-400 hover:text-gold transition-colors text-sm">Gallery</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-gold transition-colors text-sm">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Our Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Dine-in</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Takeaway</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Home Delivery</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Catering</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Private Events</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-playfair text-lg font-bold mb-6">Contact Info</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-gold mt-1"></i>
+                            <span class="text-gray-400 text-sm">Desai Naka, Kalyan - Shilphata Rd, near Croma Showroom, Dombivli, Mumbai</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-phone-alt text-gold"></i>
+                            <a href="tel:+917900072900" class="text-gray-400 hover:text-gold transition-colors text-sm">+91 7900072900</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fas fa-clock text-gold"></i>
+                            <span class="text-gray-400 text-sm">8:00 AM – 11:30 PM</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <!-- Bottom Bar -->
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+                <p class="text-gray-400 text-sm text-center md:text-left">
+                    © 2024 Kanha Pure Veg. All Rights Reserved.
+                </p>
+                <div class="flex items-center gap-6">
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-400 hover:text-gold transition-colors text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // ==================== NAVBAR SCROLL EFFECT ====================
+        const navbar = document.getElementById('navbar');
+        const navLinks = document.querySelectorAll('.nav-link');
+        const logoText = document.querySelectorAll('#navbar h1, #navbar p');
+        
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('bg-primary-dark/95', 'backdrop-blur-lg', 'shadow-lg');
+                navbar.classList.remove('bg-transparent');
+            } else {
+                navbar.classList.remove('bg-primary-dark/95', 'backdrop-blur-lg', 'shadow-lg');
+                navbar.classList.add('bg-transparent');
+            }
+        });
+        
+        // ==================== MOBILE MENU ====================
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            }
+        });
+        
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.querySelector('i').classList.remove('fa-times');
+                mobileMenuBtn.querySelector('i').classList.add('fa-bars');
+            });
+        });
+        
+        // ==================== SCROLL REVEAL ANIMATION ====================
+        const revealElements = document.querySelectorAll('.reveal');
+        
+        const revealOnScroll = () => {
+            revealElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                const revealPoint = 100;
+                
+                if (elementTop < windowHeight - revealPoint) {
+                    element.classList.add('active');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+        
+        // ==================== RESERVATION FORM ====================
+         const reservationForm = document.getElementById('reservation-form');
+        
+        reservationForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const formData = new FormData(reservationForm);
+            const name = formData.get('name');
+            const phone = formData.get('phone');
+            const guests = formData.get('guests');
+            const date = formData.get('date');
+            const time = formData.get('time');
+            
+            // Format the date
+            const dateObj = new Date(date);
+            const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+            const months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+            
+            const dayName = days[dateObj.getDay()];
+            const day = dateObj.getDate();
+            const month = months[dateObj.getMonth()];
+            const year = dateObj.getFullYear();
+            const formattedDate = `${dayName}, ${day} ${month} ${year}`;
+            
+            // Format the time (convert 24h to 12h with AM/PM)
+            const [hours, minutes] = time.split(':');
+            let hour = parseInt(hours);
+            const ampm = hour >= 12 ? 'PM' : 'AM';
+            hour = hour % 12 || 12;
+            const formattedTime = `${hour}:${minutes} ${ampm}`;
+            
+            // Create WhatsApp message
+            const message = `Hello Kanha Pure Veg! 🌿
+I would like to reserve a table.
+
+📋 Reservation Details:
+━━━━━━━━━━━━━━━━━━━
+👤 Name: ${name}
+📱 Phone: ${phone}
+👥 Number of People: ${guests}
+📅 Date: ${formattedDate}
+⏰ Time: ${formattedTime}
+
+Looking forward to dining with you! 😊`;
+            
+            // Encode message for URL
+            const encodedMessage = encodeURIComponent(message);
+            
+            // WhatsApp number (replace with restaurant's number)
+            const whatsappNumber = '917900072900';
+            
+            // Redirect to WhatsApp
+            window.open(`https://wa.me/${whatsappNumber}?text=${encodedMessage}`, '_blank');
+            
+            // Reset form
+            reservationForm.reset();
+        });
+        
+        // ==================== SMOOTH SCROLL FOR ANCHOR LINKS ====================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // ==================== ACTIVE NAV LINK ON SCROLL ====================
+        const sections = document.querySelectorAll('section[id]');
+        
+        window.addEventListener('scroll', () => {
+            let current = '';
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                
+                if (pageYOffset >= sectionTop - 200) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.classList.remove('text-gold');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-gold');
+                }
+            });
+        });
+        
+        // ==================== PARALLAX EFFECT FOR HERO ====================
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const heroSection = document.getElementById('home');
+            if (heroSection) {
+                heroSection.style.backgroundPositionY = `${scrolled * 0.5}px`;
+            }
+        });
+    </script>
+</body>
+</html>
